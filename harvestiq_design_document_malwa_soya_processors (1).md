@@ -1,9 +1,9 @@
 # HarvestIQ Release 1.0 — Design Document
 
 **Client:** Malwa Soya Processors Pvt. Ltd., Indore
-**Document Reference:** Based on BRD `LV/DEL/BRD/2026-252` (v1.0) & Public Market Data Guide `LV/DEL/NOTE/2026-151`
+**Document Reference:** Based on BRD (v1.0) & Public Market Data Guide 
 **Version:** 1.1 (Updated per Client Review Feedback)
-**Status:** Resubmitted for Client Approval (Build paused past first data slice until written OK)
+**Status:** Resubmitted for Client Approval
 **Date Sent:** 27 December 2026
 
 ## 1. Data flow
@@ -22,7 +22,6 @@
 | **Dashboard** | Streamlit | Mobile-responsive UI for MD & Procurement; loads in $< 5$ seconds. |
 | **Reproducibility & CI** | Docker, GitHub Actions | One-command rebuild on a clean machine; automated tests on every PR. |
 
-*Note: Forecasting (Release 2.0), oil/meal yield, and commodity exchange hedging are explicitly out of scope for Release 1.0.*
 
 ## 3. Tables and How They Are Built
 
